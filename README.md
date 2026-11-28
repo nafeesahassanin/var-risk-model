@@ -10,37 +10,6 @@ analysis.
 
 ---
 
-## What is Value at Risk?
-
-Value at Risk answers one practical question:
-
-*"If I invest $10,000 in this stock, how much could I lose on a 
-bad day — and how confident am I in that estimate?"*
-
-A 95% confidence VaR of $287 means that on 95% of trading days, 
-losses on a $10,000 investment won't exceed $287. On the worst 5% 
-of days — roughly 12 to 13 days per year — losses are expected to 
-exceed that threshold.
-
----
-
-## Why These Three Stocks?
-
-The three stocks were chosen to represent genuinely different types 
-of risk:
-
-- **Apple (AAPL)** — large-cap tech, relatively stable, one of 
-  the most widely held stocks in the world
-- **Tesla (TSLA)** — high-growth tech, known for dramatic price 
-  swings driven heavily by company-specific news
-- **JPMorgan Chase (JPM)** — one of the largest banks in the 
-  world, driven by interest rates and financial system health 
-
-Comparing all three shows how the same risk framework behaves across 
-different asset types.
-
----
-
 ## The Four Methods
 
 ### 1. Historical VaR
